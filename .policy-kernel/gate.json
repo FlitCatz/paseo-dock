@@ -16,6 +16,12 @@
       "rules": []
     }
   },
+  "protected_producer_paths": [
+    "Makefile",
+    "scripts/**",
+    "go.mod",
+    "go.sum"
+  ],
   "checks": [
     {
       "id": "boundaries",
