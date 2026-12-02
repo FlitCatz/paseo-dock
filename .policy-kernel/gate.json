@@ -1,0 +1,27 @@
+{
+  "policy": {
+    "schema_version": 5,
+    "policy_digest": "0000000000000000000000000000000000000000000000000000000000000000",
+    "required_check_name": "policy-kernel/advisory",
+    "max_evidence_age_seconds": 604800,
+    "authorized_actors": [],
+    "required_sensor_ids": [],
+    "required_reviews": {
+      "minimum_reviewers": 1,
+      "require_provider_independence": true,
+      "allowed_providers": []
+    },
+    "scope_rules": {
+      "default_required_sensor_ids": ["boundaries"],
+      "rules": []
+    }
+  },
+  "checks": [
+    {
+      "id": "boundaries",
+      "workflow": ".github/workflows/templates.yml",
+      "job": "boundaries",
+      "source": {"kind": "light"}
+    }
+  ]
+}
